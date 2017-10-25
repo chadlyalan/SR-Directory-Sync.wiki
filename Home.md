@@ -12,7 +12,7 @@ _If you want files or folders to be unmoved, create a folder called 'safe'.  Any
 1. SSH to the gwsupport server as root. 
 
 1. Run the script by entering the following command:
-python /files/username/srsync.py
+python /files/username/srsync.py  
 _replace "username" with the name of your gwsupport directory_
 
 
