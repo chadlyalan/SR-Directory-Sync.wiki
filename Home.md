@@ -2,18 +2,17 @@ Welcome to the SR-Directory-Sync wiki!
 _A lightweight python script that organizes the Service Request directories within an engineer's gwsupport directory_
 
 # Setup
-1. Name the directory to be organized the same as your Siebel username.
-The script uses the name of the present working directory as the username to pull information from Siebel.
-
-1. Download the script to that directory.  
+1. Download the setup.py script and srsync.py script to any given directory  
 https://github.com/chadlyalan/SR-Directory-Sync/releases/latest
 _If you want files or folders to be unmoved, create a folder called 'safe'.  Anything in that folder is excluded._
+_the two files must be in the same directory_
 
-1. SSH to the gwsupport server as root. 
+1. Run the setup script by entering the following command:
+python setup.py  
 
-1. Run the script by entering the following command:
-python /files/username/srsync.py  
-_replace "username" with the name of your gwsupport directory_
+_The current version of this script creates directories and assigns them ownership that pertains to the gwsupport server. 
+ If you have used older versions of the sync script, you can run the ownership_fix script in that directory to change the ownership of folders with the incorrect ownership, so that it will match other files/folders created on the gwsupport server._
+
 
 
 
