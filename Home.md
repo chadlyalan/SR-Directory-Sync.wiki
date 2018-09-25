@@ -2,10 +2,10 @@ Welcome to the SR-Directory-Sync wiki!
 _A lightweight python script that organizes the Service Request directories within an engineer's gwsupport directory_
 
 # Setup
-1. Download the setup.py script and srsync.py script to any given directory  
+1. Download the source code zip file to your gwsupport directory  
 https://github.com/chadlyalan/SR-Directory-Sync/releases/latest
 _If you want files or folders to be unmoved, create a folder called 'safe'.  Anything in that folder is excluded._
-_the two files must be in the same directory_
+_the srsync and setup files must be in the same directory_
 
 1. Run the setup script by entering the following command:
 python setup.py  
